@@ -1,5 +1,5 @@
 while True:
-    x=input("/nEnter Your Value (or Type EXIT to end the program):")
+    x=input("\nEnter Your Value (or Type EXIT to end the program):")
 
     if x.lower() == "exit":
         print("Program ended.")
@@ -20,7 +20,7 @@ while True:
     elif x.startswith("{") and x.endswith("}"):
         x = eval(x)
 
-    print("/n Detected Data Type :")
+    print("\nDetected Data Type :")
     print("int:",type(x) == int)
     print("float:", type(x) == float)
     print("bool:", type(x) == bool)
